@@ -1,4 +1,6 @@
 
+# This is an archive repository, the latest OpenEVSE and EmonEVSE firmware is now available from https://github.com/OpenEVSE/open_evse
+
 Firmware for OpenEVSE controller used in OpenEnergyMonitor EmonEVSE units sold in (UK/EU) via the OpenEnergyMonitor store. In collaboration with OpenEVSE.
 
 https://shop.openenergymonitor.com/evse/
